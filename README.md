@@ -37,6 +37,7 @@ A Pokémon-themed UNO card game built with PHP and vanilla JavaScript. Play agai
 
 ## Screenshots
 
+<img width="800" height="363" alt="image" src="https://github.com/user-attachments/assets/d4726cfa-aa7c-489a-a020-20b760f3b7bd" />
 
 
 ## Installation
